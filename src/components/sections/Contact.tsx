@@ -22,7 +22,7 @@ export const Contact = () => {
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
                 <CalPopupButton
                   placement="contact-booking"
-                  className="bg-brand-purple hover:bg-opacity-80 text-white font-bold py-3 px-8 rounded-full text-lg transition-transform transform hover:scale-105 active:scale-95 inline-block animate-pulse"
+                  className="bg-brand-purple-dark hover:bg-brand-dark text-white font-bold py-3 px-8 rounded-full text-lg transition-transform transform hover:scale-105 active:scale-95 inline-block animate-pulse"
                 >
                   Prendre rendez-vous
                 </CalPopupButton>
@@ -30,7 +30,7 @@ export const Contact = () => {
                   href="https://wa.me/33649653186"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full text-lg transition-transform transform hover:scale-105 active:scale-95 inline-block flex items-center justify-center gap-2"
+                  className="bg-green-700 hover:bg-green-800 text-white font-bold py-3 px-8 rounded-full text-lg transition-transform transform hover:scale-105 active:scale-95 inline-block flex items-center justify-center gap-2"
                 >
                   <WhatsAppIcon className="w-5 h-5" />
                   WhatsApp

@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { CalPopupButton } from "../booking/CalPopupButton";
 
 const PROMO = {
@@ -25,7 +26,13 @@ const isPromoVisible = () => {
 };
 
 export const PromoBanner = () => {
-  if (!isPromoVisible()) return null;
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    setVisible(isPromoVisible());
+  }, []);
+
+  if (!visible) return null;
 
   return (
     <section aria-label="Offre spéciale Consultation Guidance Complète" className="bg-white">

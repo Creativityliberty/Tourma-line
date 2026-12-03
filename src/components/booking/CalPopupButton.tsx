@@ -52,10 +52,17 @@ export const CalPopupButton = ({
     await openCalPopup(calLink, fallbackUrl);
   };
 
+  const accessibleLabel =
+    anchorProps["aria-label"] ??
+    (typeof children === "string" && children.trim() === "Prendre rendez-vous"
+      ? "Prendre rendez-vous en ligne sur Cal.com"
+      : undefined);
+
   return (
     <>
       <ConversionLink
         {...anchorProps}
+        aria-label={accessibleLabel}
         kind="booking"
         placement={placement}
         href={href}
@@ -88,7 +95,7 @@ export const CalPopupButton = ({
                     setChoiceOpen(false);
                     void openCalPopup(choice.calLink, `https://cal.com/${choice.calLink}`);
                   }}
-                  className="rounded-full bg-brand-purple px-6 py-3 font-bold text-white transition hover:bg-brand-purple-dark"
+                  className="rounded-full bg-brand-purple-dark px-6 py-3 font-bold text-white transition hover:bg-brand-dark"
                 >
                   {choice.label}
                 </button>

@@ -63,7 +63,7 @@ export const Hero = ({ onNavClick: _onNavClick }: { onNavClick: NavClickHandler 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <CalPopupButton
             placement="hero"
-            className="bg-brand-purple hover:bg-opacity-80 text-white font-bold py-3 px-8 rounded-full text-lg transition-transform transform hover:scale-105 active:scale-95 animate-pulse inline-block shadow-lg min-w-[220px]"
+            className="bg-brand-purple-dark hover:bg-brand-dark text-white font-bold py-3 px-8 rounded-full text-lg transition-transform transform hover:scale-105 active:scale-95 animate-pulse inline-block shadow-lg min-w-[220px]"
           >
             Prendre rendez-vous
           </CalPopupButton>
@@ -73,7 +73,7 @@ export const Hero = ({ onNavClick: _onNavClick }: { onNavClick: NavClickHandler 
             href="https://wa.me/33649653186"
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-full text-lg transition-transform transform hover:scale-105 active:scale-95 inline-flex items-center justify-center gap-2 shadow-lg min-w-[220px]"
+            className="bg-green-700 hover:bg-green-800 text-white font-bold py-3 px-6 rounded-full text-lg transition-transform transform hover:scale-105 active:scale-95 inline-flex items-center justify-center gap-2 shadow-lg min-w-[220px]"
           >
             <WhatsAppIcon className="w-5 h-5" />
             WhatsApp

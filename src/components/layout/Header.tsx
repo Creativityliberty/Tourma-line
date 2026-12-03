@@ -35,7 +35,8 @@ export const Header = ({ onNavClick }: { onNavClick: NavClickHandler }) => {
                     <div className="w-10 h-10 rounded-full overflow-hidden border border-white/20 bg-white flex items-center justify-center flex-shrink-0 transition-transform duration-500 group-hover/logo:rotate-[360deg]">
                         <img
                             src="/logo-tourmaline.webp"
-                            alt="Tourma-Line"
+                            alt=""
+                            aria-hidden="true"
                             className="w-full h-full object-cover"
                             width={40}
                             height={40}
@@ -61,7 +62,7 @@ export const Header = ({ onNavClick }: { onNavClick: NavClickHandler }) => {
                     <a
                         href="/rendezvous"
                         onClick={onNavClick}
-                        className="bg-brand-purple hover:bg-opacity-80 text-white font-bold py-2 px-4 rounded-full transition-all duration-300 transform active:scale-95 text-sm ml-2"
+                        className="bg-brand-purple-dark hover:bg-brand-dark text-white font-bold py-2 px-4 rounded-full transition-all duration-300 transform active:scale-95 text-sm ml-2"
                     >
                         Prendre rendez-vous
                     </a>
@@ -115,7 +116,7 @@ export const Header = ({ onNavClick }: { onNavClick: NavClickHandler }) => {
                             onNavClick(event);
                             setMobileMenuOpen(false);
                         }}
-                        className="block bg-brand-purple hover:bg-opacity-80 text-white font-bold py-2 px-4 rounded-full text-center transition-all duration-300 mt-2"
+                        className="block bg-brand-purple-dark hover:bg-brand-dark text-white font-bold py-2 px-4 rounded-full text-center transition-all duration-300 mt-2"
                     >
                         Prendre rendez-vous
                     </a>

@@ -64,10 +64,29 @@ export const BlogOverview = () => {
             ))}
           </div>
 
+          {blogPosts.length > 3 && (
+            <div className="mt-12 max-w-5xl mx-auto text-center">
+              <p className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-4">
+                Autres guides disponibles
+              </p>
+              <div className="flex flex-wrap justify-center gap-3">
+                {blogPosts.slice(3).map((post) => (
+                  <Link
+                    key={post.id}
+                    to={`/blog/${post.slug}`}
+                    className="rounded-full border border-brand-lilas/40 bg-brand-lilas/10 px-4 py-2 text-sm font-medium text-brand-dark hover:border-brand-purple-dark hover:text-brand-purple-dark transition-colors"
+                  >
+                    {post.title}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
+
           <div className="mt-16 text-center">
              <Link 
               to="/blog"
-              className="inline-flex items-center gap-2 bg-brand-purple text-white px-8 py-3 rounded-full font-bold transition-all hover:scale-105 active:scale-95 shadow-lg shadow-brand-purple/20"
+              className="inline-flex items-center gap-2 bg-brand-purple-dark hover:bg-brand-dark text-white px-8 py-3 rounded-full font-bold transition-all hover:scale-105 active:scale-95 shadow-lg shadow-brand-purple/20"
              >
                Explorer tous les articles
                <span className="transform rotate-180"><ArrowLeftIcon className="w-4 h-4" /></span>

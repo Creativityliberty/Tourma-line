@@ -36,10 +36,12 @@ function lastModifiedForRoute(route) {
   return SITE_LAST_MOD;
 }
 
-const entries = [...new Set(getRoutes())].map((route) => ({
-  loc: `${BASE_URL}${route === "/" ? "/" : route}`,
-  lastmod: lastModifiedForRoute(route),
-}));
+const entries = [...new Set(getRoutes())]
+  .filter((route) => !legalRoutes.has(route))
+  .map((route) => ({
+    loc: `${BASE_URL}${route === "/" ? "/" : route}`,
+    lastmod: lastModifiedForRoute(route),
+  }));
 
 function buildXml() {
   const urls = entries

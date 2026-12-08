@@ -9,7 +9,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, "..");
 
 export const BASE_URL = "https://www.tourma-line.fr";
-export const SITE_LAST_MOD = "2026-09-09";
+export const SITE_LAST_MOD = "2026-12-08";
 
 export const SERVICES = [
   { slug: "numerologie", label: "Numérologie" },

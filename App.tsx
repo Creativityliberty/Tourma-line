@@ -16,6 +16,7 @@ import { Consultations } from "./src/components/sections/Consultations";
 import { Formules } from "./src/components/sections/Formules";
 import { Process } from "./src/components/sections/Process";
 import { LocalZone } from "./src/components/sections/LocalZone";
+import { CityLinks } from "./src/components/sections/CityLinks";
 import { Testimonials } from "./src/components/sections/Testimonials";
 import { TestimonialsTicker } from "./src/components/sections/TestimonialsTicker";
 import { About } from "./src/components/sections/About";
@@ -112,6 +113,7 @@ function HomePage() {
       <Benefits />
       <Process />
       <LocalZone />
+      <CityLinks />
       <Testimonials />
       <About />
       <FAQ />

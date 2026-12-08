@@ -75,6 +75,15 @@ export const Footer = () => {
                                 <li><Link to="/blog" className="hover:text-brand-purple underline">Guides & blog</Link></li>
                             </ul>
                         </nav>
+                        <nav aria-label="Secteurs en Normandie">
+                            <h4 className="text-lg font-semibold mb-3">Secteurs</h4>
+                            <ul className="text-sm text-gray-300 space-y-2 mb-5">
+                                <li><Link to="/zones/fecamp-caux-littoral" className="hover:text-brand-purple underline">Fécamp Caux Littoral</Link></li>
+                                <li><Link to="/zones/cote-d-albatre" className="hover:text-brand-purple underline">Côte d&apos;Albâtre</Link></li>
+                                <li><Link to="/zones/caux-seine-agglo" className="hover:text-brand-purple underline">Caux Seine Agglo</Link></li>
+                                <li><Link to="/zones/pays-de-caux" className="hover:text-brand-purple underline">Pays de Caux</Link></li>
+                            </ul>
+                        </nav>
                         <nav aria-label="Liens légaux">
                             <h4 className="text-lg font-semibold mb-3">Liens légaux</h4>
                             <ul className="text-sm text-gray-300 space-y-2">

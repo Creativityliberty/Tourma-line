@@ -6,6 +6,7 @@ const navItems = [
     { href: "/", label: "Accueil" },
     { href: "/prestations", label: "Prestations" },
     { href: "/avis", label: "Avis clients" },
+    { href: "/#consultations-france", label: "Secteurs" },
 ];
 
 export const Header = ({ onNavClick }: { onNavClick: NavClickHandler }) => {

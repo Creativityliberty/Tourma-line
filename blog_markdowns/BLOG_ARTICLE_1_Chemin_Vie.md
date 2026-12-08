@@ -7,7 +7,7 @@ slug: "calcul-chemin-de-vie-numerologie"
 author: "Line Simon"
 ---
 
-# Calcul du Chemin de Vie - Le Guide Numérologie 2026
+## Calcul du Chemin de Vie - Le Guide Numérologie 2026
 
 **Le calcul de votre chemin de vie s'effectue en additionnant tous les chiffres de votre date de naissance (Jour + Mois + Année), puis en réduisant le résultat final par addition temporelle pour obtenir un chiffre unique situé entre 1 et 9. Les nombres 11, 22 et 33 font exception : ce sont des "Maîtres Nombres" qui ne se réduisent pas.**
 

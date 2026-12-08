@@ -71,10 +71,17 @@ for (const route of [...routes, ...extraRoutes]) {
     // (Pages sans Helmet — ex. accueil — conservent celles du template index.html.)
     let cleanTemplate = template;
     if (titleMatch) cleanTemplate = cleanTemplate.replace(/<title>[^<]*<\/title>/i, '');
-    if (metaMatches.length) cleanTemplate = cleanTemplate.replace(/<meta[^>]*name="description"[^>]*>/i, '');
-    if (metaMatches.length) cleanTemplate = cleanTemplate.replace(/<meta[^>]*name="keywords"[^>]*>/i, '');
+    if (metaMatches.some(m => /name="description"/i.test(m))) cleanTemplate = cleanTemplate.replace(/<meta[^>]*name="description"[^>]*>/i, '');
+    if (metaMatches.some(m => /name="keywords"/i.test(m))) cleanTemplate = cleanTemplate.replace(/<meta[^>]*name="keywords"[^>]*>/i, '');
     if (metaMatches.some(m => /name="robots"/i.test(m))) cleanTemplate = cleanTemplate.replace(/<meta[^>]*name="robots"[^>]*>/i, '');
-    if (linkMatches.length) cleanTemplate = cleanTemplate.replace(/<link[^>]*rel="canonical"[^>]*>/i, '');
+    if (metaMatches.some(m => /property="og:type"/i.test(m))) cleanTemplate = cleanTemplate.replace(/<meta[^>]*property="og:type"[^>]*>/i, '');
+    if (metaMatches.some(m => /property="og:url"/i.test(m))) cleanTemplate = cleanTemplate.replace(/<meta[^>]*property="og:url"[^>]*>/i, '');
+    if (metaMatches.some(m => /property="og:title"/i.test(m))) cleanTemplate = cleanTemplate.replace(/<meta[^>]*property="og:title"[^>]*>/i, '');
+    if (metaMatches.some(m => /property="og:description"/i.test(m))) cleanTemplate = cleanTemplate.replace(/<meta[^>]*property="og:description"[^>]*>/i, '');
+    if (metaMatches.some(m => /name="twitter:title"/i.test(m))) cleanTemplate = cleanTemplate.replace(/<meta[^>]*name="twitter:title"[^>]*>/i, '');
+    if (metaMatches.some(m => /name="twitter:description"/i.test(m))) cleanTemplate = cleanTemplate.replace(/<meta[^>]*name="twitter:description"[^>]*>/i, '');
+    if (metaMatches.some(m => /property="twitter:url"/i.test(m))) cleanTemplate = cleanTemplate.replace(/<meta[^>]*property="twitter:url"[^>]*>/i, '');
+    if (linkMatches.some(l => /rel="canonical"/i.test(l))) cleanTemplate = cleanTemplate.replace(/<link[^>]*rel="canonical"[^>]*>/i, '');
 
     // Préparer l'injection dans le <head>
     const headInject = `

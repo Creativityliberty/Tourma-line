@@ -1,7 +1,7 @@
 ---
 title: "Soin Lahochi à distance : comment se déroule une séance énergétique ?"
-seoTitle: "Soin Lahochi à distance : déroulement & conseils | Tourma-Line"
-description: "Comment se passe un soin énergétique Lahochi à distance ? Déroulement, préparation, ressentis possibles et précautions avec Line Simon, énergéticienne en Seine-Maritime."
+seoTitle: "Soin Lahochi à distance : déroulement & conseils"
+description: "Comment se passe un soin énergétique Lahochi à distance ? Déroulement, préparation, ressentis et précautions avec Line à Gerponville."
 slug: "soin-lahochi-bienfaits-distance"
 date: "2026-08-07"
 readTime: "7 min"

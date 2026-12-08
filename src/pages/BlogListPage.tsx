@@ -33,7 +33,9 @@ export const BlogListPage = () => {
     <div className="min-h-screen bg-white font-sans">
       <Helmet>
         <title>Blog Officiel — Tourma-Line | Numérologie & Clarté</title>
-        <meta name="description" content="Découvrez tous nos articles sur la numérologie, la guidance et le bien-être spirituel. Trouvez les réponses à vos questions et explorez vos cycles de vie." />
+        <meta name="description" content="Découvrez nos articles sur la numérologie, la cartomancie et le bien-être Lahochi. Explorez vos cycles de vie avec Tourma-Line." />
+        <meta name="robots" content="index, follow" />
+        <link rel="canonical" href="https://www.tourma-line.fr/blog" />
       </Helmet>
 
       <Header onNavClick={handleNavClick} />

@@ -35,7 +35,7 @@ export const PrestationsPage = () => {
         <title>Prestations & Tarifs | Numérologie, Cartomancie, Lahochi — Tourma-Line</title>
         <meta
           name="description"
-          content="Découvrez mes prestations de numérologie, cartomancie et Lahochi, ainsi que les accompagnements pour animaux et l'harmonisation d'objets. Cabinet à Gerponville ou à distance selon la prestation."
+          content="Prestations de numérologie, cartomancie et Lahochi, accompagnement animaux et harmonisation d'objets. Cabinet à Gerponville ou à distance."
         />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://www.tourma-line.fr/prestations" />

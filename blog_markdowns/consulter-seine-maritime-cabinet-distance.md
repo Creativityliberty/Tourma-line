@@ -1,6 +1,6 @@
 ---
 title: "Où consulter en Seine-Maritime : cabinet proche ou consultation à distance ?"
-seoTitle: "Voyance, numérologie et énergétique en Seine-Maritime : où consulter ?"
+seoTitle: "Cartomancie, numérologie & Lahochi en Seine-Maritime"
 description: "Gerponville, Fécamp, Pays de Caux, Côte d'Albâtre, Caux Seine ou distance : choisissez le format de consultation adapté sans faux cabinet local."
 slug: "consulter-seine-maritime-cabinet-distance"
 date: "2026-08-08"

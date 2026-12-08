@@ -23,6 +23,9 @@ export const ConsultationDistancePage = () => {
           rel="canonical"
           href="https://www.tourma-line.fr/consultation-a-distance"
         />
+        <meta property="og:title" content="Consultation à distance | Cartomancie, Numérologie & Lahochi — Tourma-Line" />
+        <meta property="og:description" content="Consultations à distance avec Line : cartomancie, numérologie et Lahochi selon la prestation." />
+        <meta property="og:url" content="https://www.tourma-line.fr/consultation-a-distance" />
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",

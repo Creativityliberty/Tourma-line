@@ -14,6 +14,9 @@ export const NumerologiePage = () => {
         />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://www.tourma-line.fr/numerologie" />
+        <meta property="og:title" content="Numérologue en Seine-Maritime | Chemin de vie — Tourma-Line" />
+        <meta property="og:description" content="Numérologie avec Line à Gerponville : chemin de vie, année personnelle et cycles. Consultation près de Fécamp et Valmont, ou à distance." />
+        <meta property="og:url" content="https://www.tourma-line.fr/numerologie" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",

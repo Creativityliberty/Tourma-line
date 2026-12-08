@@ -14,6 +14,9 @@ export const CartomancePage = () => {
         />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://www.tourma-line.fr/cartomancie" />
+        <meta property="og:title" content="Cartomancienne en Seine-Maritime | Gerponville — Tourma-Line" />
+        <meta property="og:description" content="Cartomancie et guidance avec Line à Gerponville, près de Fécamp et Valmont, ou à distance." />
+        <meta property="og:url" content="https://www.tourma-line.fr/cartomancie" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",

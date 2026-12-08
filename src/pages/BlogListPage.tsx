@@ -36,6 +36,9 @@ export const BlogListPage = () => {
         <meta name="description" content="Découvrez nos articles sur la numérologie, la cartomancie et le bien-être Lahochi. Explorez vos cycles de vie avec Tourma-Line." />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://www.tourma-line.fr/blog" />
+        <meta property="og:title" content="Blog Officiel — Tourma-Line | Numérologie & Clarté" />
+        <meta property="og:description" content="Découvrez nos articles sur la numérologie, la cartomancie et le bien-être Lahochi. Explorez vos cycles de vie avec Tourma-Line." />
+        <meta property="og:url" content="https://www.tourma-line.fr/blog" />
       </Helmet>
 
       <Header onNavClick={handleNavClick} />

@@ -14,6 +14,9 @@ export const LahochiPage = () => {
         />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://www.tourma-line.fr/soin-lahochi" />
+        <meta property="og:title" content="Lahochi en Seine-Maritime | Gerponville — Tourma-Line" />
+        <meta property="og:description" content="Séances Lahochi avec Line à Gerponville, près de Fécamp et Valmont, ou à distance. Un temps de détente, de recentrage et de bien-être." />
+        <meta property="og:url" content="https://www.tourma-line.fr/soin-lahochi" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",

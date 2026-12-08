@@ -33,6 +33,9 @@ export const RendezVousPage = () => {
         />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://www.tourma-line.fr/rendezvous" />
+        <meta property="og:title" content="Prendre rendez-vous | Tourma-Line" />
+        <meta property="og:description" content="Réservez une consultation avec Line : cartomancie, numérologie ou séance Lahochi, au cabinet à Gerponville ou à distance." />
+        <meta property="og:url" content="https://www.tourma-line.fr/rendezvous" />
       </Helmet>
 
       <Header onNavClick={handleNavClick} />

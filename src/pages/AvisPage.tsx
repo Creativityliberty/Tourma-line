@@ -33,6 +33,9 @@ export const AvisPage = () => {
         />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://www.tourma-line.fr/avis" />
+        <meta property="og:title" content="Avis clients | Tourma-Line à Gerponville" />
+        <meta property="og:description" content="Avis clients Tourma-Line : retours sur les consultations de cartomancie, numérologie et séances Lahochi à Gerponville et à distance." />
+        <meta property="og:url" content="https://www.tourma-line.fr/avis" />
       </Helmet>
 
       <Header onNavClick={handleNavClick} />
